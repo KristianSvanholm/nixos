@@ -54,6 +54,15 @@ with lib; {
       })
       (mkIf config.homelab.clusterInit {
         disable = ["traefik"];
+        environmentFile = "/var/lib/secrets/k3s-etcd-s3.env";
+        extraFlags = [
+          "--etcd-s3"
+          "--etcd-s3-endpoint=${config.homelab.ip}:3900"
+          "--etcd-s3-insecure"
+          "--etcd-s3-bucket=etcd"
+          "--etcd-s3-bucket-lookup-type=path"
+          "--etcd-s3-retention=14"
+        ];
       })
     ];
   };
