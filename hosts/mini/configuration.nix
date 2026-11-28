@@ -70,5 +70,9 @@
     firefox
     librepods
     nvtopPackages.full
+    # the rpc secret stays on hl-0
+    (writeShellScriptBin "garage" ''
+      exec ssh -t 192.168.3.112 sudo garage "$(printf '%q ' "$@")"
+    '')
   ];
 }
