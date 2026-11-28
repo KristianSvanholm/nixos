@@ -1,6 +1,7 @@
 {
   config,
   modulesPath,
+  pkgs,
   ...
 }: {
   imports = [
@@ -52,6 +53,8 @@
     extraGroups = ["wheel"];
   };
   security.sudo.wheelNeedsPassword = false;
+
+  environment.systemPackages = [pkgs.dix];
 
   system.stateVersion = "26.11";
 }
