@@ -36,6 +36,8 @@ in {
       User = "garage";
       Group = "garage";
       UMask = "0027";
+      # garage creates data/ and meta-snapshots/ itself
+      ReadWritePaths = lib.mkForce [dir];
     };
   };
   users.users.garage = {
@@ -45,11 +47,8 @@ in {
   users.groups.garage = {};
   users.users.${config.user.name}.extraGroups = ["garage"];
 
-  systemd.tmpfiles.rules = [
-    "d ${dir} 0750 garage garage -"
-    "d ${dir}/data 0750 garage garage -"
-    "d ${dir}/meta-snapshots 0750 garage garage -"
-  ];
+  # tmpfiles won't descend from the krs-owned backups/ into a garage-owned dir
+  systemd.tmpfiles.rules = ["d ${dir} 0750 garage garage -"];
 
   # pods on hl-1 show up as 192.168.3.91 (flannel snat); pods on hl-0 keep their pod ip
   networking.firewall.extraCommands = lib.concatMapStrings (src: ''
