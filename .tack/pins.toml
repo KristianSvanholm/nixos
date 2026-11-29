@@ -1,0 +1,67 @@
+[shorturls]
+gh = "github:{path}"
+nc = "github:nix-community/{path}"
+noctalia = "github:noctalia-dev/{path}"
+
+# all_follow maps input names at every depth to the top-level pin they follow
+# opt out per-input with exclude_follow, scope with flake: or tack:
+[all_follow]
+nixpkgs = "nixpkgs"
+# nixpkgs = ["nixpkgs-stable", "nixpkgs-unstable"]
+
+[groups.desktop]
+exclude_follow = ["nixpkgs"]
+
+[inputs]
+
+[inputs.nix-darwin]
+url = "gh:nix-darwin/nix-darwin/master"
+
+[inputs.comin]
+url = "gh:nlewo/comin"
+
+[inputs.nixpkgs]
+url = "gh:nixos/nixpkgs/nixos-unstable"
+
+[inputs.nur-packages]
+url = "gh:KristianSvanholm/nur-packages"
+
+[inputs.nvf]
+url = "gh:notashelf/nvf"
+
+[inputs.proton-cachyos]
+url = "gh:powerofthe69/proton-cachyos-nix"
+
+[inputs.stylix]
+url = "gh:danth/stylix"
+exclude_follow = ["nixpkgs"]
+
+[inputs.sysc-greet]
+url = "gh:nomadcxx/sysc-greet"
+
+[inputs.disko]
+url = "nc:disko"
+
+[inputs.home-manager]
+url = "nc:home-manager"
+
+[inputs.nix-index-database]
+url = "nc:nix-index-database"
+
+[inputs.desktop.noctalia]
+url = "noctalia:noctalia/cachix"
+
+[inputs.desktop.noctalia-greeter]
+url = "noctalia:noctalia-greeter"
+
+[inputs.desktop.luciole]
+url = "noctalia:luciole"
+
+[inputs.desktop.umbriel]
+url = "noctalia:umbriel"
+
+[inputs.tack]
+url = "gh:manic-systems/tack"
+exclude_follow = ["nixpkgs"]
+
+
