@@ -33,7 +33,6 @@ in {
     # root-owned, or tmpfiles refuses to descend into the rules below
     "d /mnt/hdd 0775 root ${owner.group} -"
     "d /mnt/hdd/backups 0755 ${o} -"
-    "d /mnt/hdd/backups/etcd 0755 ${o} -"
     "d /mnt/hdd/share 0755 ${o} -"
   ];
 
