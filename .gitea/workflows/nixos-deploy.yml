@@ -4,6 +4,7 @@ on:
     branches: [main]
   pull_request:
 
+# plain git instead of actions/checkout: no third-party js runs on the host
 jobs:
   build:
     runs-on: nix
@@ -11,7 +12,11 @@ jobs:
       matrix:
         host: [homelab-0, homelab-1]
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        run: |
+          git init -q
+          git fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git checkout -qf FETCH_HEAD
 
       - name: Build ${{ matrix.host }}
         run: nix build .#nixosConfigurations.${{ matrix.host }}.config.system.build.toplevel --print-build-logs
@@ -23,9 +28,12 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
       - name: Promote main to deploy
-        run: git push origin HEAD:deploy
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init -q
+          # full history: the push must prove it fast-forwards deploy
+          git fetch -q "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA" refs/heads/deploy
+          git -c credential.helper='!f() { echo username=x-access-token; echo "password=$TOKEN"; }; f' \
+            push "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "${GITHUB_SHA}:refs/heads/deploy"
