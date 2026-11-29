@@ -49,8 +49,10 @@
   users = {
     users.${config.user.name} = {
       isNormalUser = true;
-      uid = 1000; # the nfs backups export squashes to this
+      uid = 1000; # owns existing files on /mnt/hdd
       extraGroups = ["networkmanager" "wheel"];
+      # jottad is a user service; without this it only runs while someone is logged in
+      linger = true;
     };
 
     defaultUserShell = pkgs.zsh;
