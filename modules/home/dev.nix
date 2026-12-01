@@ -19,6 +19,7 @@
   };
 
   home.packages = with pkgs; [
+    gitea-cli
     k9s
     just
     stow
