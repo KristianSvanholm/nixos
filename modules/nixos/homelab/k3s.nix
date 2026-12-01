@@ -56,6 +56,8 @@ with lib; {
         disable = ["traefik"];
         environmentFile = "/var/lib/secrets/k3s-etcd-s3.env";
         extraFlags = [
+          # run `k3s secrets-encrypt enable` before the first switch with this
+          "--secrets-encryption"
           "--etcd-s3"
           "--etcd-s3-endpoint=${config.homelab.ip}:3900"
           "--etcd-s3-insecure"
