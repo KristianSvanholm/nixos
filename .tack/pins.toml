@@ -52,13 +52,13 @@ url = "nc:nix-index-database"
 url = "noctalia:noctalia/cachix"
 
 [inputs.desktop.noctalia-greeter]
-url = "noctalia:noctalia-greeter"
+url = "noctalia:noctalia-greeter/cachix"
 
 [inputs.desktop.luciole]
-url = "noctalia:luciole"
+url = "noctalia:luciole/cachix"
 
 [inputs.desktop.umbriel]
-url = "noctalia:umbriel"
+url = "noctalia:umbriel/cachix"
 
 [inputs.tack]
 url = "gh:manic-systems/tack"
