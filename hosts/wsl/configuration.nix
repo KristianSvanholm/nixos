@@ -8,6 +8,7 @@
     inputs.nixos-wsl.nixosModules.default
     ../configuration.nix
     ../../modules/nixos/dev.nix
+    ../../modules/nixos/docker.nix
     ../../modules/nix-cache.nix
   ];
 
