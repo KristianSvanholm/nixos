@@ -26,6 +26,11 @@
       adguard-pi = nixpkgs.lib.nixosSystem {
         modules = [./hosts/adguard-pi/configuration.nix];
       };
+      wsl = nixpkgs.lib.nixosSystem {
+         system = "x86_64-linux";
+         specialArgs = {inherit inputs;};
+         modules = [./hosts/wsl/configuration.nix];
+      };
     };
 
     darwinConfigurations.darwin = nix-darwin.lib.darwinSystem {

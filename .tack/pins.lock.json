@@ -6,6 +6,7 @@
     "luciole": "github:noctalia-dev/luciole",
     "nix-darwin": "github:nix-darwin/nix-darwin/master",
     "nix-index-database": "github:nix-community/nix-index-database",
+    "nixos-wsl": "github:nix-community/NixOS-WSL/main",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
     "noctalia-greeter": "github:noctalia-dev/noctalia-greeter",
@@ -69,6 +70,15 @@
     "rev": "dc814325a5da6712f1eaa5f99cfa5f9ce4aa3cb5",
     "narHash": "sha256-Qe8pt4CGwko+PM9q69RPUXo2SzxUH7IRA0hUMj6rzn4=",
     "lastModified": 1796022594,
+    "public": true
+  },
+  "nixos-wsl": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "NixOS-WSL",
+    "rev": "05721a428830972f025a8575b1a19c418d422d1b",
+    "narHash": "sha256-ncpk0eCCyhU7M7U/PGbtwb1PXqobksBBYbJJ13abV2g=",
+    "lastModified": 1794368463,
     "public": true
   },
   "nixpkgs": {
