@@ -4,7 +4,7 @@
   pkgs,
   ...
 }: let
-  dir = "/mnt/hdd/backups/garage";
+  dir = "/mnt/hdd/garage";
 in {
   services.garage = {
     enable = true;
