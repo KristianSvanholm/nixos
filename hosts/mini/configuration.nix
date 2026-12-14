@@ -17,16 +17,16 @@
     ../../modules/nixos/audio.nix
     ../../modules/nixos/noctalia-greeter.nix
     ../../modules/nixos/umbriel.nix
-    ../../modules/nixos/niri.nix
+    #../../modules/nixos/niri.nix
     ../../modules/nixos/1pass.nix
     ../../modules/nixos/zsa.nix
     ../../modules/nixos/steam.nix
     #../../modules/nixos/tailscale.nix
-    ../../modules/nixos/nautilus.nix
+    #../../modules/nixos/nautilus.nix
     ../../modules/nixos/luciole.nix
     ../../modules/nixos/jotta.nix
     #../../modules/nixos/virt.nix
-    ../../modules/nixos/work.nix
+    #../../modules/nixos/work.nix
     #../../modules/nixos/obs.nix
     #../../modules/nixos/homelab/ssh.nix
     ../../modules/nixos/homelab/nfs-client.nix
