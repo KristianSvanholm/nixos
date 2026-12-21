@@ -6,6 +6,7 @@
     ../../modules/home/noctalia
     ../../modules/home/gtk.nix
     ../../modules/home/ghostty.nix
+    ../../modules/home/rex.nix
   ];
 
   git.opSSHKey = true;

@@ -13,6 +13,7 @@
     "nur-packages": "github:KristianSvanholm/nur-packages",
     "nvf": "github:notashelf/nvf",
     "proton-cachyos": "github:powerofthe69/proton-cachyos-nix",
+    "rex": "https://pkgs.superlogical.com/rex/nix/stable.tar.gz",
     "stylix": "github:danth/stylix",
     "sysc-greet": "github:nomadcxx/sysc-greet",
     "tack": "github:manic-systems/tack",
@@ -134,6 +135,12 @@
     "narHash": "sha256-isL3OSy91TNSZ0A1Fq8IUhvEYMyCgAG1c//wKwAxiBc=",
     "lastModified": 1796225280,
     "public": true
+  },
+  "rex": {
+    "type": "tarball",
+    "url": "https://pkgs.superlogical.com/rex/nix/stable/1.0.1.tar.gz",
+    "narHash": "sha256-XsMHbwTwIsvGv53ffvOh1uXjt6u3FiDJWQxrCCQEXO0=",
+    "lastModified": 1796316660
   },
   "stylix": {
     "type": "github",

@@ -61,6 +61,7 @@
     users.${config.user.name} = {
       isNormalUser = true;
       extraGroups = ["networkmanager" "wheel"];
+      linger = true;
     };
   };
 

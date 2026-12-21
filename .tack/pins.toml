@@ -67,4 +67,7 @@ url = "noctalia:umbriel/cachix"
 url = "gh:manic-systems/tack"
 exclude_follow = ["nixpkgs"]
 
+[inputs.rex]
+url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz"
+
 
