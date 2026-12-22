@@ -14,6 +14,7 @@
     "nvf": "github:notashelf/nvf",
     "proton-cachyos": "github:powerofthe69/proton-cachyos-nix",
     "rex": "https://pkgs.superlogical.com/rex/nix/stable.tar.gz",
+    "rex-rune": "github:shuv1337/rex-rune",
     "stylix": "github:danth/stylix",
     "sysc-greet": "github:nomadcxx/sysc-greet",
     "tack": "github:manic-systems/tack",
@@ -141,6 +142,17 @@
     "url": "https://pkgs.superlogical.com/rex/nix/stable/1.0.1.tar.gz",
     "narHash": "sha256-XsMHbwTwIsvGv53ffvOh1uXjt6u3FiDJWQxrCCQEXO0=",
     "lastModified": 1796316660
+  },
+  "rex-rune": {
+    "type": "github",
+    "owner": "shuv1337",
+    "repo": "rex-rune",
+    "rev": "36bfc9a192ba74d8b9c8f80662ec99cdae779f73",
+    "narHash": "sha256-p0+UEwZvxQmSjuPpr/44HmtYA0ubIVuub1GBu7xvxhg=",
+    "lastModified": 1797810844,
+    "public": true,
+    "tag": "v0.23.1",
+    "version": "0.23.1"
   },
   "stylix": {
     "type": "github",

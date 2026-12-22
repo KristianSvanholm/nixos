@@ -21,7 +21,7 @@
     ../../modules/nixos/1pass.nix
     ../../modules/nixos/zsa.nix
     ../../modules/nixos/steam.nix
-    #../../modules/nixos/tailscale.nix
+    ../../modules/nixos/tailscale.nix
     #../../modules/nixos/nautilus.nix
     ../../modules/nixos/luciole.nix
     ../../modules/nixos/jotta.nix
@@ -43,12 +43,18 @@
     hostName = "mini";
 
     firewall.enable = true;
+    firewall.interfaces.tailscale0.allowedTCPPorts = [7297];
     enableIPv6 = true;
     networkmanager.enable = true;
   };
 
   services = {
     printing.enable = true;
+  };
+
+  nix.settings = {
+    extra-substituters = ["https://rex-rune.cachix.org"];
+    extra-trusted-public-keys = ["rex-rune.cachix.org-1:a4YAUumUdnqntmKL5x1x7tg5v6JQ7Th2S8oBIZlO71E="];
   };
 
   programs.nh = {

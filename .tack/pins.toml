@@ -70,4 +70,9 @@ exclude_follow = ["nixpkgs"]
 [inputs.rex]
 url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz"
 
+[inputs.rex-rune]
+url = "gh:shuv1337/rex-rune"
+tag = "v{version}"
 
+
+exclude_follow = ["nixpkgs"]

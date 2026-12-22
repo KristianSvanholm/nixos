@@ -1,15 +1,14 @@
 {
   inputs,
-  osConfig,
+  pkgs,
   ...
 }: {
   imports = [inputs.rex.homeManagerModules.default];
 
   services.rex = {
     enable = true;
-    tailscale = {
-      enable = true;
-      hostname = osConfig.networking.hostName;
-    };
+    extraListen = ["tailnet://:7297"];
   };
+
+  home.packages = [inputs.rex-rune.packages.${pkgs.stdenv.hostPlatform.system}.default];
 }
