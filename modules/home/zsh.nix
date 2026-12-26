@@ -26,6 +26,8 @@
       gu = "git pull";
 
       k = "kubectl";
+
+      tss = "tailscale switch --list | tail -n +2 | fzf | awk '{print $1}' | xargs -r tailscale switch";
     };
 
     defaultKeymap = "viins";

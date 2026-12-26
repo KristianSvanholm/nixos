@@ -76,6 +76,13 @@
       plugins.enabled = ["harveywuk/airpods"];
       plugin_settings."harveywuk/airpods".panel_position = "auto";
 
+      audio = {
+        enable_volume_sounds = false;
+        enable_power_sounds = false;
+        enable_screenshot_sounds = false;
+        sound_volume = 0.3;
+      };
+
       location.auto_locate = true;
 
       nightlight.enabled = true;
