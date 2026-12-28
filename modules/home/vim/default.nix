@@ -27,10 +27,12 @@
         enable = true;
         registers = "unnamedplus";
       };
-      theme = {
-        enable = true;
-        name = "gruvbox";
-        style = "dark";
+      extraPlugins.neovim-ayu = {
+        package = pkgs.vimPlugins.neovim-ayu;
+        setup = ''
+          require("ayu").setup({})
+          vim.cmd.colorscheme("ayu-dark")
+        '';
       };
 
       options.signcolumn = "yes";

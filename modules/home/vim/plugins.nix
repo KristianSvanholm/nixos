@@ -1,7 +1,7 @@
 {...}: {
   programs.nvf.settings.vim = {
     statusline.lualine.enable = true;
-    statusline.lualine.setupOpts.options.theme = "gruvbox_dark";
+    statusline.lualine.setupOpts.options.theme = "ayu_dark";
     autocomplete.nvim-cmp.enable = true;
     /*
       # Produces graphical artifacts...

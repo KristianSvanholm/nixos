@@ -119,9 +119,9 @@
           repeat = false;
         };
 
-        "Mod+Space" = "scratchpad-toggle";
-        "Mod+Shift+Space" = "window-move-to-scratchpad";
-        "Mod+Ctrl+Space" = "window-restore-from-scratchpad";
+        "Mod+S" = "scratchpad-toggle";
+        "Mod+Shift+S" = "window-move-to-scratchpad";
+        "Mod+Ctrl+S" = "window-restore-from-scratchpad";
 
         "Mod+1" = "workspace-switch --index 1";
         "Mod+2" = "workspace-switch --index 2";
