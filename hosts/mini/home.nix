@@ -24,6 +24,7 @@
   services.easyeffects.enable = true;
 
   home.packages = with pkgs; [
+    apps2samsung
     prismlauncher
     jotta-cli
     nitch
