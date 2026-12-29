@@ -14,6 +14,7 @@
       "monitor.bluez.properties" = {
         "bluez5.roles" = ["a2dp_sink" "a2dp_source"];
         "bluez5.autoswitch-profile" = false;
+        "bluez5.codecs" = ["sbc" "sbc_xq" "ldac" "aptx" "aptx_hd"];
       };
     };
   };
