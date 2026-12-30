@@ -18,7 +18,6 @@ in {
     enable = true;
 
     exports = ''
-      /mnt/hdd/jelly ${app (cluster ++ [mini]) 1}
       /mnt/hdd/media ${app (cluster ++ [mini]) 7}
       /mnt/hdd/immich ${app cluster 2}
       /mnt/hdd/share ${exportTo [mini] "${base},fsid=6"}
