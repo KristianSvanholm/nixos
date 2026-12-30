@@ -15,7 +15,7 @@
   };
 in {
   fileSystems = {
-    "/mnt/jelly" = share "jelly";
+    "/mnt/media" = share "media";
     "/mnt/share" = share "share";
   };
 }

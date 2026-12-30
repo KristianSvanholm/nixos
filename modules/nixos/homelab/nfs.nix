@@ -19,6 +19,7 @@ in {
 
     exports = ''
       /mnt/hdd/jelly ${app (cluster ++ [mini]) 1}
+      /mnt/hdd/media ${app (cluster ++ [mini]) 7}
       /mnt/hdd/immich ${app cluster 2}
       /mnt/hdd/share ${exportTo [mini] "${base},fsid=6"}
     '';
@@ -33,6 +34,7 @@ in {
     # root-owned, or tmpfiles refuses to descend into the rules below
     "d /mnt/hdd 0775 root ${owner.group} -"
     "d /mnt/hdd/share 0755 ${o} -"
+    "d /mnt/hdd/media 2775 ${config.user.name} media -"
   ];
 
   networking.firewall.allowedTCPPorts = [2049];
