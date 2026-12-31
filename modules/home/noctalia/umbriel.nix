@@ -8,6 +8,7 @@
   home.packages = [
     pkgs.xwayland-satellite
     pkgs.wl-clipboard
+    pkgs.playerctl
   ];
 
   programs.umbriel = {
